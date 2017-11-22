@@ -1,3 +1,20 @@
+## Burns Depression Checklist
+|    | 0 - Not at all | 1 - Somewhat | 2 - Moderately | 3 - A lot | 4 - Extremely |
+| --- | --- | --- | --- | --- | --- |
+| 1. Thought |  |  |  |  |
+| 2. Thought |  |  |  |  |
+| 3. Thought |  |  |  |  |
+| 4. Thought |  |  |  |  |
+| 5. Thought |  |  |  |  |
+| 6. Thought |  |  |  |  |
+| 7. Thought |  |  |  |  |
+| 8. Thought |  |  |  |  |
+| 9. Thought |  |  |  |  |
+| 10. Thought |  |  |  |  |
+| 11. Thought |  |  |  |  |
+| 12. Thought |  |  |  |  |
+| 12. Thought |  |  |  |  |
+
 ## Definitions of Cognitive Distortions
 
 ### All-or-Nothing Thinking
