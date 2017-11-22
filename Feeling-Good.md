@@ -1,4 +1,5 @@
 ## Burns Depression Checklist
+
 | Symptom | Not at all | Somewhat | Moderately | A lot | Extremely |
 | --- | --- | --- | --- | --- | --- |
 | 1. Feeling sad or down in the dumps |  |  |  |  |
@@ -62,6 +63,7 @@ This is an extreme form of overgeneralization. Instead of describing your error,
 You see yourself as the cause of some negative external event which in fact you were not primarily responsible for.
 
 ## Triple-column Technique
+
 | Automatic Thought | Cognitive Distortion | Rational Response |
 | --- | --- | --- |
 | I never do anything right. | Overgeneralization. | Not true! I do a lot of things right. |
@@ -70,6 +72,35 @@ You see yourself as the cause of some negative external event which in fact you 
 | This shows what a jerk I am. | Labeling. | Come on, now. I'm not "a jerk." |
 | I'll make a fool of myself. | Labeling. Fortune teller error. | I'm not "a fool" either. I may appear foolish sometimes, but that doesn't make me a fool. Everyone makes mistakes sometimes. |
 
+## The Antiprocrastination Sheet
+
+| Activity | Predicted Difficulty | Predicted Satisfaction | Actual Difficulty | Actual Satisfaction |
+| --- | --- | --- | --- | --- |
+| Outline the paper | 90% | 10% | 10% | 60% |
+| Write a rough draft | 90% | 10% | 15% | 75% |
+| Write the final draft | 75% | 10% | 10% | 80% |
+| Review and send the paper | 50% | 5% | 0% | 95% |
+
+## The Pleasure-Predicting Sheet
+
+| Activity | With Whom? | Predicted Satisfaction  | Actual Satisfaction |
+| --- | --- | --- | --- |
+| Reading | Self | 50% | 60% | 
+| Dinner with Bob | Bob | 80% | 90% | 
+| Art museum | Self | 50% | 65% | 
+| Susan's party | Susan and friends | 75% | 60% | 
+| Jogging | Self | 60% | 75% |
+| Lunch | Susan and Bob | 70% | 70% |
+
+## The But-Rebuttal Method
+
+| But Column | But Rebuttal |
+| --- | --- |
+| I really *should* finish that task, but I'm just not in the mood. | I'll feel more like it once get started. When I'm done I'll feel terrific. |
+| But there's so much to do, it would take forever. | It won't take as long as I expect. I can always just do a part of it now. | 
+| But I'm too tired. | So just do some of it and then take a rest. | 
+| I'd rather rest now and watch TV. | I can, but I won't feel very good about it knowing this task is hanging over my head. | 
+| But I'm just too lazy to do it today. | That can't be true, I've done things like this many times in the past. | 
 
 ## Self-Activation Methods
 
