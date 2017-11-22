@@ -1,5 +1,5 @@
 ## Burns Depression Checklist
-| Symptom | Not at all (0) | Somewhat (1) | Moderately (2) | A lot (3) | Extremely (4) |
+| Symptom | Not at all | Somewhat | Moderately | A lot | Extremely |
 | --- | --- | --- | --- | --- | --- |
 | 1. Feeling sad or down in the dumps |  |  |  |  |
 | 2. Feeling unhappy or blue |  |  |  |  |
