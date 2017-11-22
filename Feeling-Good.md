@@ -61,6 +61,16 @@ This is an extreme form of overgeneralization. Instead of describing your error,
 ### Personalization
 You see yourself as the cause of some negative external event which in fact you were not primarily responsible for.
 
+## Triple-column Technique
+| Automatic Thought | Cognitive Distortion | Rational Response |
+| --- | --- | --- |
+| I never do anything right. | Overgeneralization. | Not true! I do a lot of things right. |
+| I'm always late. | Overgeneralization. | I'm not *always* late. I've been on time plenty of times. If I'm late more often than I'd like, I'll work on this problem and develop a method to overcome it. |
+| Everyone will look down on me. | Mind reading. Overgeneralization. All-or-nothing thinking. Fortune teller error. | Someone may be disappointed, but it's not the end of the world.  |
+| This shows what a jerk I am. | Labeling. | Come on, now. I'm not "a jerk." |
+| I'll make a fool of myself. | Labeling. Fortune teller error. | I'm not "a fool" either. I may appear foolish sometimes, but that doesn't make me a fool. Everyone makes mistakes sometimes. |
+
+
 ## Self-Activation Methods
 
 | Target Symptoms | Self-Activation Techniques | Purpose of the Method |
