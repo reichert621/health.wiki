@@ -1,19 +1,31 @@
 ## Burns Depression Checklist
-|    | 0 - Not at all | 1 - Somewhat | 2 - Moderately | 3 - A lot | 4 - Extremely |
+| Symptom | Not at all (0) | Somewhat (1) | Moderately (2) | A lot (3) | Extremely (4) |
 | --- | --- | --- | --- | --- | --- |
-| 1. Thought |  |  |  |  |
-| 2. Thought |  |  |  |  |
-| 3. Thought |  |  |  |  |
-| 4. Thought |  |  |  |  |
-| 5. Thought |  |  |  |  |
-| 6. Thought |  |  |  |  |
-| 7. Thought |  |  |  |  |
-| 8. Thought |  |  |  |  |
-| 9. Thought |  |  |  |  |
-| 10. Thought |  |  |  |  |
-| 11. Thought |  |  |  |  |
-| 12. Thought |  |  |  |  |
-| 12. Thought |  |  |  |  |
+| 1. Feeling sad or down in the dumps |  |  |  |  |
+| 2. Feeling unhappy or blue |  |  |  |  |
+| 3. Crying spells or tearfulness |  |  |  |  |
+| 4. Feeling discouraged |  |  |  |  |
+| 5. Feeling hopeless |  |  |  |  |
+| 6. Low self-esteem |  |  |  |  |
+| 7. Feeling worthless or inadequate |  |  |  |  |
+| 8. Guilt or shame |  |  |  |  |
+| 9. Criticizing yourself or blaming yourself |  |  |  |  |
+| 10. Difficulty making decisions |  |  |  |  |
+| 11. Loss of interest in family, friends, or colleagues |  |  |  |  |
+| 12. Loneliness |  |  |  |  |
+| 13. Spending less time with family or friends |  |  |  |  |
+| 14. Loss of motivation |  |  |  |  |
+| 15. Loss of interest in work or other activities |  |  |  |  |
+| 16. Avoiding work or other activities |  |  |  |  |
+| 17. Loss of pleasure or satisfaction in life |  |  |  |  |
+| 18. Feeling tired |  |  |  |  |
+| 19. Difficulty sleeping or sleeping too much |  |  |  |  |
+| 20. Decreased or increased appetite |  |  |  |  |
+| 21. Loss of interest in sex |  |  |  |  |
+| 22. Worrying about your health |  |  |  |  |
+| 23. Do you have any suicidal thoughts? |  |  |  |  |
+| 24. Would you like to end your life? |  |  |  |  |
+| 25. Do you have a plan for harming yourself? |  |  |  |  |
 
 ## Definitions of Cognitive Distortions
 
