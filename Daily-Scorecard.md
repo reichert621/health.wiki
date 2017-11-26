@@ -1,9 +1,10 @@
 ## Tasks
 
 - **Read**
-  - [ ] Book (4 pt)
-  - [ ] Long article (2 pt)
-  - [ ] Short article (1 pt)
+  - [ ] 2 hour (8 pt)
+  - [ ] 1 hour (4 pt)
+  - [ ] 40 mins (2 pt)
+  - [ ] 20 mins (1 pt)
 - **Write**
   - [ ] Blog entry (8 pt)
   - [ ] Journaling (4 pt)
