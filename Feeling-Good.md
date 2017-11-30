@@ -28,6 +28,35 @@
 | 24. Would you like to end your life? |  |  |  |  |
 | 25. Do you have a plan for harming yourself? |  |  |  |  |
 
+## Novaco Anger Scale
+
+Rank from 0 - 4:
+1. You unpack an appliance you have just bought, plug it in, and discover that it doesn't work.
+2. Being overcharged by a repairman.
+3. Being singled out for correction, when the actions of others go unnoticed.
+4. Getting your car stuck in the mud or snow.
+5. You are talking to someone and they don't answer you.
+6. Someone pretends to be something they are not.
+7. While you are struggling to carry four cups of coffee, someone bumps into you, spilling it everywhere.
+8. You have hung up your clothes, but someone knocks them to the floor and fails to pick them up.
+9. You are hounded by a salesperson from the moment you walk into a store.
+10. You have made arrangements to go somewhere with a person who flakes at the last minute.
+11. Being joked about or teased.
+12. Your car is stalled at a traffic light, and the guy behind you is leaning on his horn.
+13. You accidentally make the wrong kind of turn in a parking lot, and someone yells at you.
+14. Someone makes a mistake and blames it on you.
+15. You are trying to concentrate, but a person near you is tapping their feet loudly.
+16. You lend someone an important book or tool, and they fail to return it.
+17. You have had a busy day, and the person you live with starts to complain about something you forgot to do.
+18. You are trying to discuss something important with a partner who isn't giving you a chance to express your feelings.
+19. You are in a discussion with someone who persists in arguing about a topic they know very little about.
+20. Someone sticks his or her nose into an argument between you and someone else.
+21. You need to get somewhere quickly, but the car in front of you is going 25 mph in a 40 mph zone.
+22. Stepping into a gob of chewing gum.
+23. Being mocked by a small group of people as you pass them.
+24. In a hurry to get somewhere, you tear a good part of your pants on a sharp object.
+25. You use your last dime to get a snack from a vending machine, but the machine swallows it.
+
 ## Definitions of Cognitive Distortions
 
 ### All-or-Nothing Thinking
