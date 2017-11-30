@@ -102,6 +102,27 @@ You see yourself as the cause of some negative external event which in fact you 
 | I'd rather rest now and watch TV. | I can, but I won't feel very good about it knowing this task is hanging over my head. | 
 | But I'm just too lazy to do it today. | That can't be true, I've done things like this many times in the past. | 
 
+## The But-Rebuttal Method
+
+| Self-Downing Statement | Self-Endorsing Statement |
+| --- | --- |
+| Anybody could clean these dishes. | If it's a routine, boring chore, I deserve extra credit for doing it. |
+| There's no point in cleaning them. They will just get dirty again. | That's the point. They'll be clean when I need them. | 
+| I could've done a better job fixing up my room. | Nothing is perfect, but I did make the room look a lot better! | 
+| It was just luck that my speech was successful. | It wasn't a matter of luck. I prepared well and delivered my talk effectively. | 
+| I washed my car, but it still doesn't look as good as my friend's new car. | The car looks much better than it did before, and I'll really enjoy driving it around. |
+
+## The TIC-TOC Technique
+
+| Task-Interfering Cognitions (TIC) | Task-Oriented Cognitions (TOC) |
+| --- | --- |
+| I'll never be able to clean out the garage. | Overgeneralization; all-or-nothing thinking. Just do a little bit and get started. There's no reason to do it all today. |
+| My work isn't very important or exciting. | Disqualifying the positive. It may seem routine to me, but it's quite important to the people I work with. I get to be creative, and sometimes it can be very enjoyable. May I could do something more exciting in my free time? |
+| Writing this paper is pointless. | All-or-nothing thinking. It doesn't have to be a masterpiece. I might learn something, and it'll feel good to get it done. |
+| If I lose this deal, I'll be a laughing stock. | Fortune-teller error; labeling. It's not shameful to lose a deal. A lot of people respect me and my work. |
+| If I talk to that girl, she'll reject me. What's the point? | Fortune-teller error; overgeneralization. They can't *all* turn me down, and it's not shameful to try. I can learn from rejection. I've got to practice to improve. |
+| This work has to be great, but I'm not feeling very creative or motivated. | All-or-nothing thinking. Just prepare an adequate draft. I can improve it later. |
+
 ## Self-Activation Methods
 
 | Target Symptoms | Self-Activation Techniques | Purpose of the Method |
