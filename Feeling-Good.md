@@ -102,7 +102,7 @@ You see yourself as the cause of some negative external event which in fact you 
 | I'd rather rest now and watch TV. | I can, but I won't feel very good about it knowing this task is hanging over my head. | 
 | But I'm just too lazy to do it today. | That can't be true, I've done things like this many times in the past. | 
 
-## The But-Rebuttal Method
+## The Self-Endorsement Technique
 
 | Self-Downing Statement | Self-Endorsing Statement |
 | --- | --- |
