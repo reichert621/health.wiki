@@ -123,6 +123,34 @@ You see yourself as the cause of some negative external event which in fact you 
 | If I talk to that girl, she'll reject me. What's the point? | Fortune-teller error; overgeneralization. They can't *all* turn me down, and it's not shameful to try. I can learn from rejection. I've got to practice to improve. |
 | This work has to be great, but I'm not feeling very creative or motivated. | All-or-nothing thinking. Just prepare an adequate draft. I can improve it later. |
 
+## Motivation Without Coercion
+
+| Advantages of Lying in Bed | Disadvantages of Lying in Bed |
+| --- | --- |
+| It's easy. | While it seems easy, it gets awfully boring and painful after a while. It's actually not so easy to do nothing and just lie here moping and criticizing myself for hours. |
+| I won't have to do anything of face my problems. | I won't be obliged to do anything if I get out of bed either, but it might make me feel better. If I avoid my problems, they won't go away, they'll just keep getting worse. I won't have the satisfaction of trying to solve them. The short-term discomfort of facing up to things is probably less depressing than the endless anguish of staying in bed. |
+| I can sleep and escape. | I can't sleep forever, and I really don't need any more sleep since I have been sleeping nearly 16 hours a day. I will probably feel less fatigued if I get up and get my body moving. |
+
+## Visualize Success
+
+Positive consequences of starting to exercise regularly:
+- Improved health
+- I'll respect myself more
+- I'll have greater self-discipline, which I can channel into other things I've been putting off
+- I'll have a lot more stamina and energy, and feel less fatigued in general
+- I'll live longer
+
+## The "Can't Lose" System
+
+| Negative Consequences of Being Rejected | Positive Thoughts and Coping Strategies |
+| --- | --- |
+| This means I'll never get a job. | Overgeneralization. This is unlikely. I can test this by applying for a series of other jobs and putting my best foot forward. |
+| My friends will look down on me. | Fortune-teller error. Maybe they will be sympathetic. |
+| If they're not sympathetic, they might say this shows I don't have what it takes. | Point out that I'm doing my best and that negative attitude doesn't help. |
+| But I'm nearly broke, and I need the money. | I've survived so far. I have friends and family that are there for me if I really need them. |
+| A lot of my friends have jobs. They'll see I can't handle the business world. | They're not all employed, and even the ones that do have jobs can probably remember a time when they were struggling to find work. |
+
+
 ## Self-Activation Methods
 
 | Target Symptoms | Self-Activation Techniques | Purpose of the Method |
