@@ -33,7 +33,7 @@ Right now the landing page is a bit "noisy," and can be pretty overwhelming/conf
 
 The point of this feature is to both encourage the user to be aware of what they're doing on a daily basis (i.e. how much time they're spending the way they'd like) as well as to remind the user which habits they'd like to incorporate into their daily routine. For example, if they have some downtime and are not sure what to do with themselves, they can look over their list for some ideas.
 
-(You can play with the UI [here](http://uprite.co/example/scorecard)!)
+(Test the UI <a href="http://uprite.co/example/scorecard" target="_blank">here</a>!)
 
 ### Tracking mental health
 ![checkin](https://user-images.githubusercontent.com/5264279/40342618-89922dfc-5d40-11e8-97a9-d39b344e54dd.gif)
@@ -45,7 +45,7 @@ It's also a bit difficult to figure out the best UI/UX for taking a 20 question 
 Alternate list view:
 <img width="1162" alt="screen shot 2018-05-22 at 11 28 49 am" src="https://user-images.githubusercontent.com/5264279/40382503-72bba536-5db3-11e8-9071-40066e07e696.png">
 
-(You can play with the UI [here](http://uprite.co/example/checklist)!)
+(Test the UI <a href="http://uprite.co/example/checklist" target="_blank">here</a>!)
 
 ### Analytics
 ![analytics](https://user-images.githubusercontent.com/5264279/40342628-9dd6a18a-5d40-11e8-900f-75b091a8fc71.gif)
