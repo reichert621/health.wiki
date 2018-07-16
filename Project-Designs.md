@@ -6,7 +6,7 @@ Brief thoughts on current and suggested designs.
 - After signing up the for the first time, the user should be logged in.
 - For now, we won't worry about verifying emails.
 
-### Current
+### Current Design
 
 Pros: Simple, minimal
 
@@ -31,7 +31,7 @@ Cons: A bit generic-looking, doesn't set itself apart
 - Optional: Include additional details per activity/task (such as frequency, streaks, impact on mental health)
 - (Need to figure out whether it's better to call these "activities", "tasks", or "habits")
 
-### Current
+### Current Design
 
 Pros: Lots of information on one page
 
@@ -59,7 +59,7 @@ Cons: Activities are not grouped in an obvious way, cards take up a lot of space
 - Main purpose: The user answers 8 to 10 questions each per assessment ("well-being", "anxiety", "depression")
 - Might combine all 3 assessments into one for simplicity
 
-### Current
+### Current Design
 
 Pros: Simple
 
@@ -88,7 +88,7 @@ Cons: Same as above, doesn't really change the overall UX. Also not sure if usin
 - Display trends from week to week, month to month, etc.
 - Display high-impact activities (i.e. activities that have the biggest positive effect on mental health scores), common mental health issues (based on assessments), etc.
 
-### Current
+### Current Design
 
 Pros: Lots of data is available, some good insights are presented
 
@@ -108,7 +108,7 @@ Cons: More or less just a re-skin of the design above without much real improvem
 - Optional view
 - Main purpose: To navigate between mental health assessments, and daily journal
 
-### Current
+### Current Design
 None
 
 ### Design Suggestion #1
@@ -123,10 +123,10 @@ Cons: Not sure if this view is necessary
 - Main purpose: A place where the user can journal about their day
 - Optional view for now
 
-### Current
+### Current Design
 <img width="881" alt="screen shot 2018-07-15 at 11 07 18 pm" src="https://user-images.githubusercontent.com/5264279/42744804-e090e256-8883-11e8-8d15-67f3e345585f.png">
 
-### Idea #1
+### Design Suggestion #1
 ![home_write_journal_editing](https://user-images.githubusercontent.com/5264279/42743501-515b8528-8879-11e8-82d2-cae48a474e16.png)
 
 # Settings view
@@ -134,11 +134,11 @@ Cons: Not sure if this view is necessary
 - Activities can be "weighted" by intensity, represented by "points"
 - Points may change to simple descriptions, e.g "easy", "medium", "difficult", "very difficult"
 
-### Current
+### Current Design
 <img width="895" alt="screen shot 2018-07-15 at 11 08 15 pm" src="https://user-images.githubusercontent.com/5264279/42744818-fea07950-8883-11e8-83e5-f7fbbb534248.png">
 
-### Idea #1
+### Design Suggestion #1
 ![task_rev](https://user-images.githubusercontent.com/5264279/42743503-51a0b6d4-8879-11e8-9402-cf9ce27d7399.png)
 
-### Idea #2
+### Design Suggestion #2
 <img width="910" alt="screen shot 2018-07-15 at 10 19 42 pm" src="https://user-images.githubusercontent.com/5264279/42744640-e013d2f8-8882-11e8-8e0d-ffdfc5844970.png">
